@@ -39,7 +39,7 @@ https://github.com/keras-team/keras/issues/3977#issuecomment-289036668
 
 
 ## GraphPipe Prediction:
-![GraphPipe Prediction](https://github.com/anburiyan/tutor-documentation/blob/master/graphpipe_prediction.png)
+![GraphPipe Prediction](https://github.com/anburiyan/tutor-documentation/blob/master/graphpipe_prediction1.png)
 ## Normal Prediction:
 ![GraphPipe Prediction](https://github.com/anburiyan/tutor-documentation/blob/master/normal_prediction.png)
 
