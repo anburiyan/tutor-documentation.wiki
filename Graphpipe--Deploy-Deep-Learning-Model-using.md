@@ -1,5 +1,5 @@
 
-Over the past few years, there is a pretty progress in machine learning. Todays, you can grab one of handful frameworks like Keras, Tensorflow and pyTourch to generate machine learning model within hours.
+Over the past few years, there is a pretty progress in machine learning. Todays, you can grab one of handful frameworks like **Keras**, **Tensorflow** and **pyTourch** to generate machine learning model within hours.
 
 But, the problem is there are many challenges to deploy the trained model into production environment. Here, I will explore how to deploy the model with few lines of coding using GraphPipe and predominantly get rid out from headache.
 
