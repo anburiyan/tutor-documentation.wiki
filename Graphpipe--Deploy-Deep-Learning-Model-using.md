@@ -11,6 +11,7 @@ Here, I will demonstrate to deploy a trained model using keras API and segregate
     - again save the entire model as .h5
     - now, you can follow the https://github.com/oracle/graphpipe-tf-py/blob/master/examples/RemoteModelWithGraphPipe.ipynb to convert the keras model into tensorflow .pb graph file
     - You should do the step a to c. So, when loading the model, the all custom objects will able to load with NO error. Else will get an error message as shown below since the loss function which I used for training is custom one and it is not in the Keras utils
+![Model Load Error](https://github.com/anburiyan/tutor-documentation/blob/master/load_modle_error.png)
     - There is an alternate way to mention the custom object. But, above the way is very easy and no need to declare the custom function in the production environment
 https://github.com/keras-team/keras/issues/3977#issuecomment-289036668
 
