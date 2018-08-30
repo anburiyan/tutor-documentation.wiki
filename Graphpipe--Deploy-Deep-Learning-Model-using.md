@@ -18,7 +18,9 @@ https://github.com/keras-team/keras/issues/3977#issuecomment-289036668
     - simply save the model as .h5
     - Now, you can follow the https://github.com/oracle/graphpipe-tf-py/blob/master/examples/RemoteModelWithGraphPipe.ipynb to convert the keras model into tensorflow .pb graph file
 
-## GraphPipe Prediction:
 
+## GraphPipe Prediction:
+![GraphPipe Prediction](https://github.com/anburiyan/tutor-documentation/blob/master/graphpipe_prediction.png)
 ## Normal Prediction:
+![GraphPipe Prediction](https://github.com/anburiyan/tutor-documentation/blob/master/normal_prediction.png)
 
